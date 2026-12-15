@@ -1,21 +1,15 @@
-# Hey, I'm Sumit 👋
+# Hey, I'm Sumit
 
-I'm a QA Automation Engineer at Accenture, working with Java, Selenium and Salesforce testing.
+I'm a QA Automation Engineer (Packaged App Development Associate) at Accenture, working with Java, Selenium WebDriver, and Salesforce CRM testing.
 
-I enjoy exploring how applications work, finding what breaks, and figuring out how to make testing more reliable. Outside my day-to-day work, I build automation projects and experiment with AI and robotics.
+**Portfolio:** [sksharma903231.github.io](https://sksharma903231.github.io/) · **LinkedIn:** [Sumit Sharma](https://www.linkedin.com/in/sumit-sharma-937047272/)
 
-### A few things I'm working with
+### Stack
 
-`Java` `Selenium` `TestNG` `Maven` `REST Assured` `SQL` `Git` `Azure DevOps`
+`Java` `Selenium WebDriver` `TestNG` `REST Assured` `JSON Schema` `Maven` `Git` `Azure DevOps` `GitHub Actions` `Linux`
 
-### Projects I've been working on
+### QA & Automation Projects
 
-- **[Java API Automation Framework](https://github.com/sksharma903231/java-api-automation-framework)** — Exploring API automation with REST Assured, response validation, schema validation and reporting.
-- **[E-commerce UI Automation](https://github.com/sksharma903231/ecommerce-ui-automation)** — Automating user journeys using Selenium, Java and the Page Object Model.
-- **[ResearchMinds AI](https://github.com/sksharma903231/Researchminds-AI)** — An independent experiment exploring retrieval-augmented generation (RAG).
-
-### Beyond testing
-
-I also enjoy exploring robotics, simulation and other engineering projects.
-
-[LinkedIn](https://www.linkedin.com/in/sumit-sharma-937047272/) · [Explore my repositories](https://github.com/sksharma903231?tab=repositories)
+- **[Java API Automation Framework](https://github.com/sksharma903231/java-api-automation-framework)** ([Live Allure Report](https://sksharma903231.github.io/java-api-automation-framework/)) — REST Assured + TestNG suite covering auth, users, products, and carts with JSON Schema validation and offline/integration profiles.
+- **[E-Commerce UI Automation](https://github.com/sksharma903231/ecommerce-ui-automation)** ([Live ExtentReport](https://sksharma903231.github.io/ecommerce-ui-automation/)) — Page Object Model Selenium suite for 9 Decathlon India discovery scenarios with headless Chrome CI.
+- **[Linux System Utilities](https://github.com/sksharma903231/linux-system-utilities)** — Reusable Bash utilities for system health checks, log analysis, test execution capture, and process checks, verified with ShellCheck in CI.
