@@ -4,6 +4,8 @@ I'm a QA Automation Engineer (Packaged App Development Associate) at Accenture, 
 
 **Portfolio:** [sksharma903231.github.io](https://sksharma903231.github.io/) · **LinkedIn:** [Sumit Sharma](https://www.linkedin.com/in/sumit-sharma-937047272/)
 
+![Profile Views](https://komarev.com/ghpvc/?username=sksharma903231&color=0f766e&style=flat-square)
+
 ### Stack
 
 `Java` `Selenium WebDriver` `TestNG` `REST Assured` `JSON Schema` `Maven` `Git` `Azure DevOps` `GitHub Actions` `Linux`
